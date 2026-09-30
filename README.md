@@ -14,30 +14,22 @@
 
 ---
 
-im a cs undergrad.
-im interested in embodied ai, with rl as a focus, autonomous robotics, decentralized systems, and pretty much any topic that touches those.
+I'm a CS undergrad focused on embodied AI, reinforcement learning, autonomous robotics, and decentralized systems.
 
-there is only one goal that i want to work toward:
-robotic brains that can actually be autonomous.
+I have one main goal: building robotic brains that are actually autonomous. I want a functional humanoid assistant someday, and I'm spending my time moving in that direction. Right now, RL looks like the clearest path to get there.
 
-i want to have a humanoid assistant some day and i want to spend my time moving in that direction.
-i see huge potential in rl for building toward autonomous robotic systems, and right now i see it as one of the clearest paths there.
+My experience covers a wide range of the stack from full-stack web dev down to bare-metal optimizations for robots and AI. 
 
-i have experience across a vast set of tools/concepts related to cs (from full stack web dev to extreme bare metal optimizations for robots and ai)
-
-i love anime. :)
+I also love anime. :)
 
 ---
 
-idk what you guys expect to see in this page, so hmm, this is what i wanted to put in here, refer to my website/linkedin for more info.
-oh also im open to collaborations, debates, etc... only related to the topics mentioned above tho... or maybe something related to those too...
+For the formal details, check out my website or LinkedIn. I'm always open to collaborations, debates, or just talking about the topics above.
 
 <a href="https://www.credly.com/badges/b5845174-0194-4f31-bd1b-107603fbeb14/public_url">
    <img src="https://images.credly.com/images/4c923ac7-3490-4198-8ee6-fa9d3eb99b0d/blob" width="150" height="150" alt="Credly Badge">
 </a>
 
-saw these badges a few times and got curious.
+Saw these badges around and got curious.
 
-ok, arch is fun, i accept it, i ditched ubuntu on all my pcs', so i guess, "i use arch btw"
-
-
+Also, Arch is fun. I finally ditched Ubuntu on all my machines, so I guess I use Arch btw.
