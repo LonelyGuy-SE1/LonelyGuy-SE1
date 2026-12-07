@@ -20,7 +20,7 @@ I have one main goal: building robotic brains that are truly autonomous. I want 
 
 My experience spans a wide range of the stack from full stack web dev down to bare-metal optimizations for robots and AI.
 
-My GitHub streak may have broken, but the work is still just as consistent—it's just scattered across GitHub, Hugging Face (I advocate for local models, I love using abliterated models), undocumented experiments, and a few projects I can't disclose yet.
+My GitHub streak may have broken, but the work is still just as consistent it's just scattered across GitHub, Hugging Face (I advocate for local models, I love using abliterated models), undocumented experiments, and a few projects I can't disclose yet.
 
 I also love anime. :)
 
